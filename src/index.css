@@ -1,0 +1,68 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f5f6fa;
+  color: #1f2430;
+}
+
+.app {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+h1 { margin-top: 0; font-size: 1.6rem; }
+
+.todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.todo-form input { flex: 1; padding: 10px; border: 1px solid #ccd; border-radius: 8px; }
+.todo-form button { padding: 10px 16px; border: 0; border-radius: 8px; background: #2f6fed; color: #fff; cursor: pointer; }
+
+.todo-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.todo-filters__buttons button {
+  margin-right: 6px;
+  padding: 6px 12px;
+  border: 1px solid #ccd;
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+}
+.todo-filters__buttons button.is-active {
+  background: #2f6fed;
+  color: #fff;
+  border-color: #2f6fed;
+}
+.todo-filters__meta { font-size: 0.9rem; color: #556; display: flex; gap: 12px; align-items: center; }
+.todo-filters__meta button { background: none; border: none; color: #c0392b; cursor: pointer; }
+
+.todo-list { list-style: none; padding: 0; margin: 0; }
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eef;
+}
+.todo-item span { flex: 1; cursor: pointer; }
+.todo-item.is-done span { text-decoration: line-through; color: #8a90a0; }
+.todo-item input[type="text"] { flex: 1; padding: 6px; border: 1px solid #ccd; border-radius: 6px; }
+.todo-item button {
+  border: 0; background: transparent; color: #c0392b; cursor: pointer;
+}
+
+.todo-empty { color: #8a90a0; text-align: center; padding: 24px 0; }
