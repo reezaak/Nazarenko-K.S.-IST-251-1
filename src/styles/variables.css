@@ -1,0 +1,19 @@
+:root {
+  --bg: #eef1f0; --surface: #fff; --ink: #1d2a33; --muted: #5b6b76;
+  --accent: #1f5f8b; --tag: #ffd23f; --danger: #b3261e; --line: #cfd8dc;
+  --gap: 16px; --radius: 8px;
+  font: 16px/1.5 'Segoe UI', system-ui, sans-serif;
+  color: var(--ink); background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+img { max-width: 100%; display: block; }
+a { color: var(--accent); }
+h1, h2, h3 { line-height: 1.25; margin: 0 0 12px; overflow-wrap: anywhere; }
+input, select, textarea, button { font: inherit; color: inherit; max-width: 100%; }
+input, select, textarea { padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+input[type='checkbox'] { width: auto; }
+[aria-invalid='true'] { border-color: var(--danger); }
+button { padding: 8px 14px; border: 1px solid var(--accent); border-radius: var(--radius); background: var(--surface); cursor: pointer; }
+button[aria-pressed='true'], button[type='submit'] { background: var(--accent); color: #fff; }
+:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
