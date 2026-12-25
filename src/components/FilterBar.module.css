@@ -1,0 +1,4 @@
+.bar { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: var(--gap); }
+.bar label { display: flex; flex-direction: column; flex: 1 1 140px; min-width: 0; }
+.bar input, .bar select { width: 100%; }
+.error { flex-basis: 100%; margin: 0; color: var(--danger); }

@@ -1,0 +1,4 @@
+.form { display: flex; flex-direction: column; gap: 12px; max-width: 560px; }
+.field { display: flex; flex-direction: column; }
+.error { color: var(--danger); }
+.calc { display: flex; flex-direction: column; gap: 8px; min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
